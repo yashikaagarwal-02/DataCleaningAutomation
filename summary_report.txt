@@ -1,0 +1,21 @@
+DATA CLEANING REPORT
+=====================
+
+Original Rows : 891
+Rows After Cleaning : 891
+Duplicates Removed : 0
+
+Missing Values After Cleaning:
+PassengerId    0
+Survived       0
+Pclass         0
+Name           0
+Sex            0
+Age            0
+SibSp          0
+Parch          0
+Ticket         0
+Fare           0
+Cabin          0
+Embarked       0
+dtype: int64
